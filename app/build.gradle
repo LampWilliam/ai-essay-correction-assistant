@@ -11,8 +11,7 @@ android {
         versionCode 1
         versionName "1.0"
 
-        // DashScope API Key（可先留空）
-        buildConfigField "String", "DASHSCOPE_API_KEY", "\"sk-6383e696f9074db4a1225fc2d3492149\""
+        buildConfigField "String", "DASHSCOPE_API_KEY", "\"sk-APIKEY\""
     }
     buildFeatures {
         buildConfig true
