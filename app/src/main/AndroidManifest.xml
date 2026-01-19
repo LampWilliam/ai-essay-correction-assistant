@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.essayassistant">
+
+    <!-- 网络权限（你已经用到） -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@drawable/logo"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EssayAssistant">
+
+        <!-- 登录页 (启动页) -->
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 注册页 -->
+        <activity android:name=".ui.RegisterActivity" />
+
+        <!-- 主页 (登录后跳转) -->
+        <activity
+            android:name=".ui.HomeActivity"
+            android:exported="false" />
+
+        <!-- 输入页 (改为普通 Activity) -->
+        <activity
+            android:name=".ui.EssayInputActivity"
+            android:exported="false" />
+
+        <!-- 批改结果页 -->
+        <activity
+            android:name=".ui.ResultActivity"
+            android:exported="false" />
+        <activity android:name=".ui.EssayHistoryActivity" />
+
+    </application>
+
+</manifest>

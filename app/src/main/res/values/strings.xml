@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">EssayAssistant</string>
+    <string-array name="grade_levels">
+        <item>小学</item>
+        <item>初中</item>
+        <item>高中</item>
+        <item>大学/成人</item>
+    </string-array>
+</resources>
